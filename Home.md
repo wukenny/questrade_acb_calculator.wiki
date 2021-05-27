@@ -14,3 +14,10 @@ When a sale transaction occurs, the new total ACB must be reduced from the previ
 ```
 [Previous Total ACB] x (([Previous Number of Shares] – [Number of Shares Sold]) / [Previous Number of Shares])
 ```
+
+# The capital gain (or loss)
+The capital gain/loss from a sale is calculated by taking the proceeds of the sale (less transaction costs) and subtracting the ACB per share multiplied by the number of shares sold:
+```
+([Share Price] x [Number of Shares Sold] – [Transaction Costs]) – (([Total ACB] / [Previous Number of Shares]) x [Number of Shares Sold]) 
+```
+
