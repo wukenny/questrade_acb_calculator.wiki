@@ -20,4 +20,5 @@ The capital gain/loss from a sale is calculated by taking the proceeds of the sa
 ```
 ([Share Price] x [Number of Shares Sold] – [Transaction Costs]) – (([Total ACB] / [Previous Number of Shares]) x [Number of Shares Sold]) 
 ```
-
+# Journaling
+On Questrade, the journaling process shows up as two "BRW" transactions, one where the quantity is subtracted from one currency and one where the quantity is added in the other currency. There is no transactions fees, so there is no impact on ACB; however, it does make new equity (w/ new currency) appears to be come out of nowhere.
