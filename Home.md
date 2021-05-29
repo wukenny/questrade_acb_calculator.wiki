@@ -24,3 +24,6 @@ The capital gain/loss from a sale is calculated by taking the proceeds of the sa
 Many investors perform the gambit in an RRSP account, but if you’re swapping currencies in a non-registered account, the swing of the currency exchange rate will make calculating of capital gain/loss tricky. To further complicate things, because both the purchase and sale need to be reported in Canadian dollars that means any transaction in DLR.U needs to be converted from USD back to CAD.
 
 On Questrade, the journaling process shows up as two "BRW" transactions, one where the quantity is subtracted from one currency and one where the quantity is added in the other currency. There is no transactions fees, so there is no impact on ACB; however, it does make new equity (w/ new currency) appears to be come out of nowhere.
+
+# Reference
+[https://www.adjustedcostbase.ca](https://www.adjustedcostbase.ca/blog/calculating-adjusted-cost-base-for-foreign-currency-cash/)
