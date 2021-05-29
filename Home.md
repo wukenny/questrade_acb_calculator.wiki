@@ -27,3 +27,5 @@ On Questrade, the journaling process shows up as two "BRW" transactions, one whe
 
 # Reference
 [https://www.adjustedcostbase.ca](https://www.adjustedcostbase.ca/blog/calculating-adjusted-cost-base-for-foreign-currency-cash/)
+
+[order-of-transactions-for-calculating-adjusted-cost-base](https://www.adjustedcostbase.ca/blog/order-of-transactions-for-calculating-adjusted-cost-base/)
